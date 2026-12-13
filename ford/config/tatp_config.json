@@ -1,0 +1,10 @@
+{
+  "tatp": {
+    "num_subscriber":      9600000,
+    "sec_sub_bkt_num":     16000000,
+    "access_info_bkt_num": 9600000,
+    "spec_fac_bkt_num":    9600000,
+    "call_fwd_bkt_num":    96000000,
+    "attempted_num": 1000000
+  }
+}

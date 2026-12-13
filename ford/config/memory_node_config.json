@@ -1,0 +1,17 @@
+{
+  "local_memory_node": {
+    "machine_num": 1,
+    "machine_id": 0,
+    "local_port": 12346,
+    "local_meta_port": 12347,
+    "use_pm": 0,
+    "mem_size_GB": 180,
+    "log_buf_size_GB": 8,
+    "pm_root": "/dev/dax0.1",
+    "workload": "SmallBank"
+  },
+  "remote_compute_nodes": {
+    "compute_node_ips": ["10.10.99.2", "10.10.99.3", "10.10.99.4", "10.10.99.5", "10.10.99.6", "10.10.99.7", "10.10.99.8", "10.10.99.9"],
+    "compute_node_ports": [12345, 12345, 12345, 12345, 12345, 12345, 12345, 12345]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "mn": [
+    {
+      "id": 0,
+      "ip": "10.10.99.1",
+      "devname": "mlx5_2",
+      "ibport": 1,
+      "gid": 1,
+      "mr_size": 64
+    }
+  ],
+  "cn": [
+    {"id": 0, "ip": "10.10.99.2", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 1, "ip": "10.10.99.3", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 2, "ip": "10.10.99.4", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 3, "ip": "10.10.99.5", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 4, "ip": "10.10.99.6", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 5, "ip": "10.10.99.7", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 6, "ip": "10.10.99.8", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 7, "ip": "10.10.99.9", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8}
+  ],
+  "smallbank": {
+    "num_accounts": 64000000,
+    "num_hot_accounts": 2560000,
+    "hot_txn_percent": 90,
+    "zipfian": 0.99,
+    "frequency_amalgamate": 15,
+    "frequency_write_check": 15,
+    "frequency_transact_savings": 15,
+    "frequency_send_payment": 25,
+    "frequency_deposit_checking": 15,
+    "frequency_balance": 15
+  }
+}

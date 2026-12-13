@@ -1,0 +1,32 @@
+{
+  "mn": [
+    {
+      "id": 0,
+      "ip": "10.10.99.1",
+      "devname": "mlx5_2",
+      "ibport": 1,
+      "gid": 1,
+      "mr_size": 72
+    }
+  ],
+  "cn": [
+    {"id": 0, "ip": "10.10.99.2", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 1, "ip": "10.10.99.3", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 2, "ip": "10.10.99.4", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 3, "ip": "10.10.99.5", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 4, "ip": "10.10.99.6", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 5, "ip": "10.10.99.7", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 6, "ip": "10.10.99.8", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8},
+    {"id": 7, "ip": "10.10.99.9", "devname": "mlx5_2", "ibport": 1, "gid": 1, "mr_size": 8}
+  ],
+  "tpcc": {
+    "num_warehouse": 320,
+    "num_district_per_warehouse": 10,
+    "num_customer_per_district": 1000,
+    "num_stock_per_warehouse": 30000,
+    "num_item": 30000,
+    "max_order_per_district": 4096,
+    "max_history_records_per_customer": 32,
+    "history_records_per_bucket": 8
+  }
+}

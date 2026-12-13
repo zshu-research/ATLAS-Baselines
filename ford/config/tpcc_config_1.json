@@ -1,0 +1,20 @@
+{
+  "tpcc": {
+    "num_warehouse": 1,
+    "warehouse_bkt_num": 1,
+
+    "num_district_per_warehouse": 10,
+    "district_bkt_num": 10,
+    
+    "num_customer_per_district": 1000,
+    "customer_bkt_num": 2000,
+    
+    "num_stock_per_warehouse": 10000,
+    "stock_bkt_num": 11000,
+    
+    "num_item": 30000,
+    "item_bkt_num": 30000,
+    
+    "attempted_num": 50000
+  }
+}

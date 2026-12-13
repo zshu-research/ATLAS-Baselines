@@ -1,0 +1,38 @@
+{
+  "mn": [
+    {
+      "id": 0,
+      "ip": "10.10.99.1",
+      "devname": "mlx5_2",
+      "ibport": 1,
+      "gid": 1,
+      "mr_size": 2
+    }
+  ],
+  "cn": [
+    {
+      "id": 0,
+      "ip": "10.10.99.1",
+      "devname": "mlx5_2",
+      "ibport": 1,
+      "gid": 1,
+      "mr_size": 2
+    }
+  ],
+  "smallbank": {
+    "num_accounts": 10000,
+    "num_hot_accounts": 1000,
+    "zipfian": 0.99
+  },
+  "tatp": {
+    "num_subscriber": 10000
+  },
+  "tpcc": {
+    "num_warehouse": 1,
+    "num_district_per_warehouse": 1,
+    "num_customer_per_district": 300,
+    "num_stock_per_warehouse": 10000,
+    "num_item": 10000,
+    "max_order_per_district": 100000
+  }
+}

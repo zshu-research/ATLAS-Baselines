@@ -1,0 +1,7 @@
+{
+  "smallbank": {
+    "num_accounts": 64000000,
+    "num_hot_accounts": 2560000,
+    "attempted_num": 1000000
+  }
+}

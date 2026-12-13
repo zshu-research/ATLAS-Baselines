@@ -1,0 +1,7 @@
+hdtx_client/build/
+hdtx_server/build/
+hdtx_client/build-smallbank/
+hdtx_server/build-smallbank/
+hdtx_client/bench_results/
+hdtx_server/bench_results/
+results/
